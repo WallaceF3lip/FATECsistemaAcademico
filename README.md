@@ -29,11 +29,14 @@ Se ela ainda não estiver instalada:
 
 ## Relação dos endpoints disponíveis
 
-| Método  | Endpoint    | Operação             |
-|---------|-------------|----------------------|
-| GET     | /api/health | Verificar o servidor |
-| GET     | /api/alunos | Listar os alunos     |
-| POST    | /api/alunos | Cadastrar um aluno   |
+| Método  | Endpoint        | Operação               |
+|---------|-----------------|------------------------|
+| GET     | /api/health     | Verificar o servidor   |
+| GET     | /api/alunos     | Listar os alunos       |
+| GET     | /api/alunos/:id | Consultar um aluno     |
+| POST    | /api/alunos     | Cadastrar um aluno     |
+| PUT     | /api/alunos/:id | Atualizar um aluno     |
+| DELETE  | /api/alunos/:id | Excluir um os alunos   |
 
 Na pasta Insomnia [`FATECsistemaAcademico\docs\Insomnia`] temos uma arquivo para importar todos os endpoints ja configurados.
 
